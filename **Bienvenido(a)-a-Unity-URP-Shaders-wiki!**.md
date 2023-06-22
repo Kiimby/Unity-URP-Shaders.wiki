@@ -1,5 +1,3 @@
-# **Bienvenido(a) a Unity-URP-Shaders wiki!**
-
 Acá encontrarás información sobre lo que incluye el paquete
 
 Para iniciar, un shader o sombreador, es un asset que contiene código para el renderizado de efectos, en este caso dentro de Unity con la herramienta Shader Graph.
