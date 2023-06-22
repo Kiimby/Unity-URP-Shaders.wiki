@@ -1,6 +1,6 @@
 1. Descomprimir el archivo .rar
 
-2. Abrir o crear un proyecto en Unity con la versión 2021.3.19f1 o superior con URP y VFX Graph (La instalación de ambos se encuentra luego de esta explicación en el documento).
+2. Abrir o crear un proyecto en Unity con la versión 2021.3.19f1 o superior con URP y VFX Graph.
 
 3. Dentro de Unity, en la carpeta de Assets, se debe hacer click derecho y seleccionar la opción “Importar Package > Custom Package”
 
