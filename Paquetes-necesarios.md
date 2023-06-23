@@ -41,6 +41,4 @@ Después de descargar URP del registro de paquetes, se procede a crear la herram
 
    ![image](https://github.com/Kiimby/Unity-URP-Shaders/assets/50971210/40bf3439-d303-48c3-957d-c1bdff7a7765)
 
-Teniendo así, ya finalizado el proceso para poder usar el paquete adjunto, realizar pruebas y utilizar los assets.
-
 
