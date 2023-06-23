@@ -1,1 +1,0 @@
-Teniendo así, ya finalizado el proceso para poder usar el paquete adjunto, realizar pruebas y utilizar los assets.
