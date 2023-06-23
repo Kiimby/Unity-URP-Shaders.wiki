@@ -1,4 +1,4 @@
-**Estos paquetes son necesarios para el funcionamiento correcto de los shaders, tanto para editarlos como para visualizarlos en su totalidad.**
+**Estos paquetes son vitales para el funcionamiento correcto de los shaders, tanto para editarlos como para visualizarlos en su totalidad.**
 
 # **Descarga URP Unity**
 Luego de la creación del proyecto con la versión instalada y de abrir el proyecto, se procede a descargar URP, el sistema de renderizado que permitirá la creación de los sombreadores.
